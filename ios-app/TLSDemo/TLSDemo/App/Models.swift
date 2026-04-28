@@ -53,4 +53,5 @@ enum ServerConfig {
 
     static var tlsURL: URL { URL(string: "https://\(host):8443/hello")! }
     static var mtlsURL: URL { URL(string: "https://\(host):8444/secure")! }
+    static var provisioningURL: URL { URL(string: "https://\(host):8445/sign-csr")! }
 }
