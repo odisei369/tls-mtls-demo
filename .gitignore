@@ -1,0 +1,10 @@
+# Generated certificates — regenerate with ./certs/generate_certs.sh
+certs/out/
+
+# Xcode
+ios-app/TLSDemo/TLSDemo.xcodeproj/xcuserdata/
+ios-app/TLSDemo/TLSDemo.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
