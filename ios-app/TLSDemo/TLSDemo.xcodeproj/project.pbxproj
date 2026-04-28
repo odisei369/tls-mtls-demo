@@ -1,0 +1,399 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		032E86009B231DDC101803FC /* MTLSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B33C38F07AB457BF865DF0 /* MTLSService.swift */; };
+		2D5BDF071AFA3E94F86D215B /* ca.der in Resources */ = {isa = PBXBuildFile; fileRef = 1C55B674DA4E1508B8E0D4A2 /* ca.der */; };
+		49BAAB478AA476C1799B74AF /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A12AEBACEB67196673B209 /* Models.swift */; };
+		55B13BE521D8E22C7F0FD827 /* TLSDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050C1D4B365643819E2A8614 /* TLSDemoView.swift */; };
+		5A43AF0CBE924F925F4FA366 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E46D303241144D5E803FECC /* ContentView.swift */; };
+		6C9243BC79E796B77BDBFC66 /* client.p12 in Resources */ = {isa = PBXBuildFile; fileRef = A9A509AC82338AEC99B200B0 /* client.p12 */; };
+		819C2F19051171E58C69DF68 /* LogConsole.swift in Sources */ = {isa = PBXBuildFile; fileRef = 888BD74FE9A9EBA773EF9FDB /* LogConsole.swift */; };
+		A235EE4CC0A5764972EADE70 /* TLSDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D94FBA0B2507C7EB2F801958 /* TLSDemoApp.swift */; };
+		A7A8BC40D3FA3B10ED00FBE7 /* CertificateHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 220ADBBCC3926B62EC7450E3 /* CertificateHelper.swift */; };
+		D6588C338041978324C7AABF /* DemoViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B6D9EA80838EC4F88545447 /* DemoViewModel.swift */; };
+		EEACA09C87DBE92B624B030A /* TLSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA9895DBEF520DB7F0661D6C /* TLSService.swift */; };
+		F0E6136C425AAB7C72D95999 /* MTLSDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAE7469287307EBEAAC97AA5 /* MTLSDemoView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		050C1D4B365643819E2A8614 /* TLSDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TLSDemoView.swift; sourceTree = "<group>"; };
+		1C55B674DA4E1508B8E0D4A2 /* ca.der */ = {isa = PBXFileReference; lastKnownFileType = file; path = ca.der; sourceTree = "<group>"; };
+		220ADBBCC3926B62EC7450E3 /* CertificateHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CertificateHelper.swift; sourceTree = "<group>"; };
+		263A1A5D9C1D7B80ED529190 /* TLSDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TLSDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B6D9EA80838EC4F88545447 /* DemoViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoViewModel.swift; sourceTree = "<group>"; };
+		7E46D303241144D5E803FECC /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		888BD74FE9A9EBA773EF9FDB /* LogConsole.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogConsole.swift; sourceTree = "<group>"; };
+		90B33C38F07AB457BF865DF0 /* MTLSService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MTLSService.swift; sourceTree = "<group>"; };
+		A9A509AC82338AEC99B200B0 /* client.p12 */ = {isa = PBXFileReference; lastKnownFileType = file; path = client.p12; sourceTree = "<group>"; };
+		AAE7469287307EBEAAC97AA5 /* MTLSDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MTLSDemoView.swift; sourceTree = "<group>"; };
+		CA9895DBEF520DB7F0661D6C /* TLSService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TLSService.swift; sourceTree = "<group>"; };
+		D5A12AEBACEB67196673B209 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		D94FBA0B2507C7EB2F801958 /* TLSDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TLSDemoApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2C0E60301409302D164C0F0E /* TLSDemo */ = {
+			isa = PBXGroup;
+			children = (
+				D819B9C7123C456519FE271C /* App */,
+				5E0766A52540D6F3E80893FC /* Resources */,
+				7FBC2717E6393A2F5C36E22F /* Services */,
+				3940801E4A91B0290875D233 /* ViewModels */,
+				79B3D663848BABEF28A5EC91 /* Views */,
+			);
+			path = TLSDemo;
+			sourceTree = "<group>";
+		};
+		3940801E4A91B0290875D233 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				4B6D9EA80838EC4F88545447 /* DemoViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		5E0766A52540D6F3E80893FC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1C55B674DA4E1508B8E0D4A2 /* ca.der */,
+				A9A509AC82338AEC99B200B0 /* client.p12 */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		79B3D663848BABEF28A5EC91 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7E46D303241144D5E803FECC /* ContentView.swift */,
+				AAE7469287307EBEAAC97AA5 /* MTLSDemoView.swift */,
+				050C1D4B365643819E2A8614 /* TLSDemoView.swift */,
+				FD55B5F68F193208BE36098E /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7FBC2717E6393A2F5C36E22F /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				220ADBBCC3926B62EC7450E3 /* CertificateHelper.swift */,
+				90B33C38F07AB457BF865DF0 /* MTLSService.swift */,
+				CA9895DBEF520DB7F0661D6C /* TLSService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B067F98CBCE1D41D509DC121 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				263A1A5D9C1D7B80ED529190 /* TLSDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D819B9C7123C456519FE271C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D5A12AEBACEB67196673B209 /* Models.swift */,
+				D94FBA0B2507C7EB2F801958 /* TLSDemoApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E679FAF2890E2BB6547D3970 = {
+			isa = PBXGroup;
+			children = (
+				2C0E60301409302D164C0F0E /* TLSDemo */,
+				B067F98CBCE1D41D509DC121 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FD55B5F68F193208BE36098E /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				888BD74FE9A9EBA773EF9FDB /* LogConsole.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		900764512E6D32B145CC6362 /* TLSDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 543E19EFC4F6CD22CB945185 /* Build configuration list for PBXNativeTarget "TLSDemo" */;
+			buildPhases = (
+				2DD969C0D826795FD1794B15 /* Sources */,
+				C954816E46D040DE64B3D2A5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TLSDemo;
+			packageProductDependencies = (
+			);
+			productName = TLSDemo;
+			productReference = 263A1A5D9C1D7B80ED529190 /* TLSDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EBAF74BF3020A4307E4A25C0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 1507D82CC04F1342264E0F56 /* Build configuration list for PBXProject "TLSDemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E679FAF2890E2BB6547D3970;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B067F98CBCE1D41D509DC121 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				900764512E6D32B145CC6362 /* TLSDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C954816E46D040DE64B3D2A5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D5BDF071AFA3E94F86D215B /* ca.der in Resources */,
+				6C9243BC79E796B77BDBFC66 /* client.p12 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2DD969C0D826795FD1794B15 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A7A8BC40D3FA3B10ED00FBE7 /* CertificateHelper.swift in Sources */,
+				5A43AF0CBE924F925F4FA366 /* ContentView.swift in Sources */,
+				D6588C338041978324C7AABF /* DemoViewModel.swift in Sources */,
+				819C2F19051171E58C69DF68 /* LogConsole.swift in Sources */,
+				F0E6136C425AAB7C72D95999 /* MTLSDemoView.swift in Sources */,
+				032E86009B231DDC101803FC /* MTLSService.swift in Sources */,
+				49BAAB478AA476C1799B74AF /* Models.swift in Sources */,
+				A235EE4CC0A5764972EADE70 /* TLSDemoApp.swift in Sources */,
+				55B13BE521D8E22C7F0FD827 /* TLSDemoView.swift in Sources */,
+				EEACA09C87DBE92B624B030A /* TLSService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A2B624324341DE31AC8689C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HSQWCV4778;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.TLSDemo;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8AECF0B4F288F3E8D0574A4F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D075D04C1D9B698F1AD71440 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HSQWCV4778;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.TLSDemo;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FF7F1FD021BF81471001F7AD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1507D82CC04F1342264E0F56 /* Build configuration list for PBXProject "TLSDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF7F1FD021BF81471001F7AD /* Debug */,
+				8AECF0B4F288F3E8D0574A4F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		543E19EFC4F6CD22CB945185 /* Build configuration list for PBXNativeTarget "TLSDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D075D04C1D9B698F1AD71440 /* Debug */,
+				1A2B624324341DE31AC8689C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EBAF74BF3020A4307E4A25C0 /* Project object */;
+}
