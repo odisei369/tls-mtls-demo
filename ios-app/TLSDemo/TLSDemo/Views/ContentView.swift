@@ -20,6 +20,14 @@ struct ContentView: View {
             .tabItem {
                 Label("mTLS", systemImage: "lock.rotation")
             }
+
+            NavigationView {
+                SEDemoView(viewModel: viewModel)
+                    .navigationTitle("Secure Enclave")
+            }
+            .tabItem {
+                Label("SE", systemImage: "cpu")
+            }
         }
     }
 }

@@ -8,14 +8,18 @@
 
 /* Begin PBXBuildFile section */
 		032E86009B231DDC101803FC /* MTLSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B33C38F07AB457BF865DF0 /* MTLSService.swift */; };
+		0FD3AE9A5CA0AAFB2F85E7DD /* CSRBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 634BA7AE252625885C6FFDA2 /* CSRBuilder.swift */; };
 		2D5BDF071AFA3E94F86D215B /* ca.der in Resources */ = {isa = PBXBuildFile; fileRef = 1C55B674DA4E1508B8E0D4A2 /* ca.der */; };
+		3FB0D47D74045974124B233D /* ASN1.swift in Sources */ = {isa = PBXBuildFile; fileRef = B61E16D303F0F3F10DFA752D /* ASN1.swift */; };
 		49BAAB478AA476C1799B74AF /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A12AEBACEB67196673B209 /* Models.swift */; };
 		55B13BE521D8E22C7F0FD827 /* TLSDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050C1D4B365643819E2A8614 /* TLSDemoView.swift */; };
 		5A43AF0CBE924F925F4FA366 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E46D303241144D5E803FECC /* ContentView.swift */; };
 		6C9243BC79E796B77BDBFC66 /* client.p12 in Resources */ = {isa = PBXBuildFile; fileRef = A9A509AC82338AEC99B200B0 /* client.p12 */; };
+		78DBDD17C170420D466A7143 /* SecureEnclaveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F6E54A582B145DB6199987F /* SecureEnclaveService.swift */; };
 		819C2F19051171E58C69DF68 /* LogConsole.swift in Sources */ = {isa = PBXBuildFile; fileRef = 888BD74FE9A9EBA773EF9FDB /* LogConsole.swift */; };
 		A235EE4CC0A5764972EADE70 /* TLSDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D94FBA0B2507C7EB2F801958 /* TLSDemoApp.swift */; };
 		A7A8BC40D3FA3B10ED00FBE7 /* CertificateHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 220ADBBCC3926B62EC7450E3 /* CertificateHelper.swift */; };
+		CB5AC9D7663D7841D7047356 /* SEDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAB3D9F76D01583B75F64A6 /* SEDemoView.swift */; };
 		D6588C338041978324C7AABF /* DemoViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B6D9EA80838EC4F88545447 /* DemoViewModel.swift */; };
 		EEACA09C87DBE92B624B030A /* TLSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA9895DBEF520DB7F0661D6C /* TLSService.swift */; };
 		F0E6136C425AAB7C72D95999 /* MTLSDemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAE7469287307EBEAAC97AA5 /* MTLSDemoView.swift */; };
@@ -23,15 +27,19 @@
 
 /* Begin PBXFileReference section */
 		050C1D4B365643819E2A8614 /* TLSDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TLSDemoView.swift; sourceTree = "<group>"; };
-		1C55B674DA4E1508B8E0D4A2 /* ca.der */ = {isa = PBXFileReference; lastKnownFileType = file; path = ca.der; sourceTree = "<group>"; };
+		1C55B674DA4E1508B8E0D4A2 /* ca.der */ = {isa = PBXFileReference; path = ca.der; sourceTree = "<group>"; };
 		220ADBBCC3926B62EC7450E3 /* CertificateHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CertificateHelper.swift; sourceTree = "<group>"; };
-		263A1A5D9C1D7B80ED529190 /* TLSDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TLSDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		263A1A5D9C1D7B80ED529190 /* TLSDemo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TLSDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2F6E54A582B145DB6199987F /* SecureEnclaveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecureEnclaveService.swift; sourceTree = "<group>"; };
 		4B6D9EA80838EC4F88545447 /* DemoViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoViewModel.swift; sourceTree = "<group>"; };
+		634BA7AE252625885C6FFDA2 /* CSRBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSRBuilder.swift; sourceTree = "<group>"; };
 		7E46D303241144D5E803FECC /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		888BD74FE9A9EBA773EF9FDB /* LogConsole.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogConsole.swift; sourceTree = "<group>"; };
 		90B33C38F07AB457BF865DF0 /* MTLSService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MTLSService.swift; sourceTree = "<group>"; };
-		A9A509AC82338AEC99B200B0 /* client.p12 */ = {isa = PBXFileReference; lastKnownFileType = file; path = client.p12; sourceTree = "<group>"; };
+		A9A509AC82338AEC99B200B0 /* client.p12 */ = {isa = PBXFileReference; path = client.p12; sourceTree = "<group>"; };
+		AAAB3D9F76D01583B75F64A6 /* SEDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SEDemoView.swift; sourceTree = "<group>"; };
 		AAE7469287307EBEAAC97AA5 /* MTLSDemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MTLSDemoView.swift; sourceTree = "<group>"; };
+		B61E16D303F0F3F10DFA752D /* ASN1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ASN1.swift; sourceTree = "<group>"; };
 		CA9895DBEF520DB7F0661D6C /* TLSService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TLSService.swift; sourceTree = "<group>"; };
 		D5A12AEBACEB67196673B209 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 		D94FBA0B2507C7EB2F801958 /* TLSDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TLSDemoApp.swift; sourceTree = "<group>"; };
@@ -72,6 +80,7 @@
 			children = (
 				7E46D303241144D5E803FECC /* ContentView.swift */,
 				AAE7469287307EBEAAC97AA5 /* MTLSDemoView.swift */,
+				AAAB3D9F76D01583B75F64A6 /* SEDemoView.swift */,
 				050C1D4B365643819E2A8614 /* TLSDemoView.swift */,
 				FD55B5F68F193208BE36098E /* Components */,
 			);
@@ -81,8 +90,11 @@
 		7FBC2717E6393A2F5C36E22F /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				B61E16D303F0F3F10DFA752D /* ASN1.swift */,
 				220ADBBCC3926B62EC7450E3 /* CertificateHelper.swift */,
+				634BA7AE252625885C6FFDA2 /* CSRBuilder.swift */,
 				90B33C38F07AB457BF865DF0 /* MTLSService.swift */,
+				2F6E54A582B145DB6199987F /* SecureEnclaveService.swift */,
 				CA9895DBEF520DB7F0661D6C /* TLSService.swift */,
 			);
 			path = Services;
@@ -150,6 +162,8 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
 			};
 			buildConfigurationList = 1507D82CC04F1342264E0F56 /* Build configuration list for PBXProject "TLSDemo" */;
 			developmentRegion = en;
@@ -187,6 +201,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3FB0D47D74045974124B233D /* ASN1.swift in Sources */,
+				0FD3AE9A5CA0AAFB2F85E7DD /* CSRBuilder.swift in Sources */,
 				A7A8BC40D3FA3B10ED00FBE7 /* CertificateHelper.swift in Sources */,
 				5A43AF0CBE924F925F4FA366 /* ContentView.swift in Sources */,
 				D6588C338041978324C7AABF /* DemoViewModel.swift in Sources */,
@@ -194,6 +210,8 @@
 				F0E6136C425AAB7C72D95999 /* MTLSDemoView.swift in Sources */,
 				032E86009B231DDC101803FC /* MTLSService.swift in Sources */,
 				49BAAB478AA476C1799B74AF /* Models.swift in Sources */,
+				CB5AC9D7663D7841D7047356 /* SEDemoView.swift in Sources */,
+				78DBDD17C170420D466A7143 /* SecureEnclaveService.swift in Sources */,
 				A235EE4CC0A5764972EADE70 /* TLSDemoApp.swift in Sources */,
 				55B13BE521D8E22C7F0FD827 /* TLSDemoView.swift in Sources */,
 				EEACA09C87DBE92B624B030A /* TLSService.swift in Sources */,
@@ -209,7 +227,6 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = HSQWCV4778;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -290,7 +307,6 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = HSQWCV4778;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;

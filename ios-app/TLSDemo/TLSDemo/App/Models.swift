@@ -31,12 +31,30 @@ enum TLSError: LocalizedError {
     case badResponse
     case noCACertificate
     case noClientIdentity
+    case noSEIdentity
 
     var errorDescription: String? {
         switch self {
         case .badResponse: return "Bad HTTP response"
         case .noCACertificate: return "Failed to load CA certificate from bundle"
         case .noClientIdentity: return "Failed to load client identity from P12"
+        case .noSEIdentity: return "No Secure Enclave identity in Keychain — run Provision first"
+        }
+    }
+}
+
+// MARK: - Secure Enclave Backend
+
+enum SEBackend {
+    case hardware
+    case software
+    case unknown
+
+    var label: String {
+        switch self {
+        case .hardware: return "Secure Enclave (hardware)"
+        case .software: return "Software Key (simulator)"
+        case .unknown:  return "Backend: probing…"
         }
     }
 }
